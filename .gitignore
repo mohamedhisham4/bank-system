@@ -17,3 +17,9 @@ Release/
 *.dll
 *.log
 *.tlog
+
+/build/
+/data/
+**/data/
+/out/
+/vcpkg_installed/
